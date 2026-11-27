@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.0 (2026-11-27)
+
+- A fourth homeowner: Walt Brennan, a water heater replacement price objection (plumbing). His 14-year-old tank is leaking, he has priced one at the hardware store and a friend will put it in. Voice `ash`.
+- `plumbing` is a new trade. Its scorecard focus is the whole job against the equipment price, sizing for the household, leak and water-damage risk, permits and code, warranty and honest pricing.
+
 ## 0.1.0 (2026-11-17)
 
 First release.

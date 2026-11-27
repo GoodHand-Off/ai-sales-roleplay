@@ -1,8 +1,8 @@
 # AI Sales Role Play: open-source voice practice for in-home sales
 
-An open-source AI sales role-play trainer for roofing, HVAC and window reps. Practice in-home sales conversations out loud with a voice AI homeowner who pushes back, then get a coaching scorecard on what you said.
+An open-source AI sales role-play trainer for roofing, HVAC, window and plumbing reps. Practice in-home sales conversations out loud with a voice AI homeowner who pushes back, then get a coaching scorecard on what you said.
 
-Built with Next.js and the OpenAI Realtime API over WebRTC. The server starts and ends every call, so the browser never holds an OpenAI key. Ships with three homeowners: a five-stage storm restoration program, an HVAC replace-or-repair talk, and a window replacement price objection.
+Built with Next.js and the OpenAI Realtime API over WebRTC. The server starts and ends every call, so the browser never holds an OpenAI key. Ships with four homeowners: a five-stage storm restoration program, an HVAC replace-or-repair talk, a window replacement price objection, and a water heater replacement price objection.
 
 | A call in progress | The scorecard afterwards |
 | --- | --- |

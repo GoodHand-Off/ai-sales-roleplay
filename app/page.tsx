@@ -7,7 +7,7 @@ import { formatDuration } from "@/lib/persona-view";
 
 export const dynamic = "force-dynamic";
 
-const TRADE_LABEL = { roofing: "Roofing", hvac: "HVAC", windows: "Windows" } as const;
+const TRADE_LABEL = { roofing: "Roofing", hvac: "HVAC", windows: "Windows", plumbing: "Plumbing" } as const;
 
 export default function HomePage() {
   const seconds = displayedSessionSeconds();

@@ -45,6 +45,8 @@ const TRADE_FOCUS: Record<Trade, string> = {
     "diagnostic evidence, repair versus replace, comfort and air quality, efficiency, how the homeowner wants to pay, and decision makers",
   windows:
     "scope comparison, installation and warranty, energy and noise, phased projects, every decision maker, and honest pricing",
+  plumbing:
+    "the whole job versus the equipment price, sizing for the household, leak and water-damage risk, permits and code, warranty, and honest pricing",
 };
 
 const END_REASON_TEXT: Record<EndReason, string> = {

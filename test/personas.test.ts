@@ -6,11 +6,12 @@ import { REALTIME_VOICES } from "@/content/personas/types";
 import { formatDuration, toPersonaView, toStageView } from "@/lib/persona-view";
 
 describe("personas", () => {
-  it("ships the three documented personas", () => {
-    expect(PERSONAS.map((persona) => persona.id)).toEqual(["sarah-chen", "gary-lindqvist", "priya-raman"]);
+  it("ships the four documented personas", () => {
+    expect(PERSONAS.map((persona) => persona.id)).toEqual(["sarah-chen", "gary-lindqvist", "priya-raman", "walt-brennan"]);
     expect(findPersona("sarah-chen")?.stages).toHaveLength(5);
     expect(findPersona("gary-lindqvist")?.trade).toBe("hvac");
     expect(findPersona("priya-raman")?.trade).toBe("windows");
+    expect(findPersona("walt-brennan")?.trade).toBe("plumbing");
   });
 
   it.each(PERSONAS.map((persona) => [persona.id, persona] as const))("%s is well formed", (_id, persona) => {

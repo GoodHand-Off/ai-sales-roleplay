@@ -25,7 +25,7 @@ export const REALTIME_VOICES = [
 export type RealtimeVoice = (typeof REALTIME_VOICES)[number];
 
 /** The trade a persona buys from; it steers the scorecard's coaching focus. */
-export type Trade = "roofing" | "hvac" | "windows";
+export type Trade = "roofing" | "hvac" | "windows" | "plumbing";
 
 /** Shown to the rep before the call. */
 export type Difficulty = "Beginner" | "Intermediate" | "Advanced";
